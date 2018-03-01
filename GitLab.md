@@ -7,3 +7,8 @@ While most common OSes are supported, [it seems gitlab.com only provides runners
 
 # Reference
 - [Gitlab CI Quick Start](https://gitlab.com/help/ci/quick_start/README)
+
+# Further Research
+- [Travis Glue Code](https://github.com/travis-ci/travis-build/blob/master/lib/travis/build/script/smalltalk.rb)
+- [Peter Unhak YAML](https://gist.github.com/peteruhnak/dc25bde74711ac3dc985e0a14c805b57) and ["cleaner version"](https://github.com/hpi-swa/smalltalkCI/issues/262#issuecomment-305463998)
+- [Peter's deployment script](https://www.peteruhnak.com/blog/2016/06/06/deploying-pharo-builds-from-travis-over-ssh/)
