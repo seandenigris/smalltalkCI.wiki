@@ -1,0 +1,1 @@
+Check out the [glue code](https://github.com/travis-ci/travis-build/blob/master/lib/travis/build/script/smalltalk.rb) that binds Travis and smalltalkCI.
