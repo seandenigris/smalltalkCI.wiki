@@ -46,3 +46,4 @@ EXPOSE 3000
 
 # Further Research
 1. [Dockerfile getting started](https://docs.docker.com/engine/reference/builder/#usage)
+2. [Dockerfile Best Practices](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/#volume)
